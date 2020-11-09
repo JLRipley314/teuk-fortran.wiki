@@ -1,6 +1,6 @@
 To run an example, first you need to compile the fortran code. Typing "make" should be sufficient, although you may need to configure the `Makefile` for the system you are working with.
 
-The fortran executable is contained under "/bin". 
+The fortran executable is contained under `/bin`. 
 
 Initial data to launch are a run are configured in the `setup.py` file. Launching a run should be a simple as typing, e.g.
 `./setup basic_run`
