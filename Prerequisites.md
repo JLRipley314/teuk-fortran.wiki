@@ -4,7 +4,7 @@ This is a python library for arbitrary precision arithematic. This library is he
 
 ### [FFTW](http://fftw.org)
 
-This is used for computing radial derivatives. I use FFTW to compute fast cosine transforms. There is a fortran code (src/mod_cheb.f90) which contains routines that directly compute the radial derivatives in Chebyshev space if you do not have FFTW.
+This is used for computing radial derivatives. I use FFTW to compute fast cosine transforms. There is a fortran module (src/mod_cheb.f90) which contains routines that directly compute the radial derivatives in Chebyshev space if you do not have FFTW.
 
 ### [OpenMP](https://www.openmp.org/)
 
